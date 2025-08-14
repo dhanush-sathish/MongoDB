@@ -60,7 +60,7 @@ export default function App() {
   };
 
   return (
-    <div className="p-4 max-w-2xl mx-auto bg-white dark:bg-gray-900 text-black dark:text-white min-h-screen transition-colors">
+    <div className="p-4 max-w-4xl mx-auto m-4 items-center justify-center border-2 backdrop-blur-2xl bg-white dark:bg-gray-900 text-black dark:text-white min-h-screen transition-colors">
       {/* Header */}
       <div className="flex justify-between items-center mb-4">
         <h1 className="text-2xl font-bold">💬 Quotes Manager</h1>
